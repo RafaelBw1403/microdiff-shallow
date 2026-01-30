@@ -1,7 +1,7 @@
 {
-	"name": "microdiff",
+	"name": "@rafael/microdiff-shallow",
 	"version": "1.5.0",
-	"description": "Small, fast, zero dependency deep object and array comparison",
+	"description": "Small, fast, zero dependency shallow/deep object and array comparison",
 	"main": "./dist/index.cjs",
 	"module": "./dist/index.js",
 	"exports": {
@@ -18,7 +18,7 @@
 		"diff",
 		"comparison"
 	],
-	"author": "AsyncBanana",
+	"author": "Rafael",
 	"license": "MIT",
 	"files": [
 		"dist"
@@ -36,8 +36,11 @@
 	"type": "module",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/AsyncBanana/microdiff"
+		"url": "https://github.com/RafaelBw1403/microdiff-shallow"
 	},
-	"homepage": "https://github.com/AsyncBanana/microdiff#readme",
-	"bugs": "https://github.com/AsyncBanana/microdiff/issues"
+	"homepage": "https://github.com/RafaelBw1403/microdiff-shallow#readme",
+	"bugs": "https://github.com/RafaelBw1403/microdiff-shallow/issues",
+	"publishConfig": {
+		"access": "public"
+	}
 }

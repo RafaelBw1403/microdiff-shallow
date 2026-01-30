@@ -1,6 +1,16 @@
 <div align="center">
 
-![Microdiff Logo](https://raw.githubusercontent.com/AsyncBanana/microdiff/master/Logo.svg)
+
+📌 Note on this version (Shallow)
+This is a custom fork of the original microdiff project created by AsyncBanana.
+
+It is published under the name @rafael/microdiff-shallow to include specific support for shallow comparison, which is required for efficient CRUD operation detection in complex objects.
+
+Original Author: AsyncBanana
+
+Original Project: github.com/AsyncBanana/microdiff
+
+This version maintains all original features and can be used as a drop-in replacement if you need the { shallow: true } option.
 
 Microdiff is a tiny (<1kb), fast, zero dependency object and array comparison library. It is significantly faster than most other deep comparison libraries, and has full TypeScript support.
 
